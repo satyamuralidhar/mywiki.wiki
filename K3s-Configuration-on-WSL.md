@@ -5,3 +5,5 @@
     $ sudo cp /etc/rancher/k3s/k3s.yaml ~/.kube/config && sudo chown $USER: ~/.kube/config && unset KUBECONFIG
     
     $ sudo chown -R $(id -u):$(id -g) $HOME/.kube/
+
+    $ export KUBECONFIG=~/.kube/config
