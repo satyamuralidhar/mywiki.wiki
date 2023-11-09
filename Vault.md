@@ -1,6 +1,6 @@
 **$ vault secrets enable -path=satya kv** 
 
-**$ vault kv put -path=satya/user01 username=passwd** 
+**$ vault kv put satya/user01 username=passwd** 
 
 **$ vault kv get -format=json satya/user1**
 
