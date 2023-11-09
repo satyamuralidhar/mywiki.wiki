@@ -13,3 +13,7 @@
 **$ vault secrets disable satya**
 
 **$ vault secrets enable satya**
+
+##Enable Secret Engine aws
+
+****
