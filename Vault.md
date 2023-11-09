@@ -7,3 +7,9 @@
 **$ vault kv get satya/user1**
 
 **$ vault kv delete satya/user1**
+
+**$ vault secrets list**
+
+**$ vault secrets disable satya**
+
+**$ vault secrets enable satya**
